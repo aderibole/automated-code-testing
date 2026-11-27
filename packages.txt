@@ -1,0 +1,9 @@
+Flask
+pytest
+pytest-flask
+gitpython
+pandas
+pylint
+radon
+textblob
+pymongo
